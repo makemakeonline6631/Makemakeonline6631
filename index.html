@@ -6,11 +6,15 @@
 <script>
   var urls = [
     "https://autopilot-traffic-yr68s6a.gamma.site/"
-    "https://autopilot-traffic-yr68s6a.gamma.site/"
-    "https://autopilot-traffic-yr68s6a.gamma.site/"
   ];
-  window.location.replace(urls[Math.floor(Math.random() * urls.length)]);
+  var target = urls[Math.floor(Math.random() * urls.length)];
+  window.location.href = target;
 </script>
 </head>
-<body></body>
+<body>
+  <a id="go" href="#">Continue</a>
+  <script>
+    document.getElementById("go").href = target;
+  </script>
+</body>
 </html>
